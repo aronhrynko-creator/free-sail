@@ -167,6 +167,7 @@ tabs.forEach((b,i)=>b.onclick=()=>scrollTo({top:gr.offsetTop+i*innerHeight}));
 const mt=v=>{h.classList.toggle('open',v);$('m').setAttribute('aria-expanded',h.classList.contains('open'))};
 $('m').onclick=()=>mt();$('nav').onclick=()=>mt(false);
 addEventListener('keydown',e=>{if(e.key==='Escape'&&h.classList.contains('open')){mt(false);$('m').focus()}});document.addEventListener('click',e=>{if(!h.contains(e.target))mt(false)});
-let past=false,end=false;const fb=()=>$('fab').classList.toggle('on',past&&!end);
+let past=false,end=false,isle=false;const fb=()=>$('fab').classList.toggle('on',past&&!end&&!isle);
+new IntersectionObserver(([e])=>{isle=e.isIntersecting;fb()},{rootMargin:'-60% 0px -40% 0px'}).observe($('greece'));
 new IntersectionObserver(([e])=>{past=!e.isIntersecting;fb()}).observe(document.querySelector('.hero'));new IntersectionObserver(([e])=>{end=e.isIntersecting||e.boundingClientRect.top<0;fb()}).observe($('contact'));
 }</script></body></html>
