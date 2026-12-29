@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>Free Sail: яхты в Греции</title>
+<meta name="claude:search" content="Сайт яхтенной компании Free Sail в Греции: аренда парусных яхт и катамаранов, продажа яхт, парусная школа, регаты, сервис и менеджмент. Посетитель подбирает яхту по дате, числу гостей и типу и пишет в WhatsApp. Крупные фото моря, островов и яхт, белый и эгейский синий.">
+<meta name="description" content="Аренда парусных яхт и катамаранов в Греции со шкипером и без. Продажа яхт, парусная школа, регаты, сервис и менеджмент.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sea:#0a4d9c;--deep:#062f63;--foam:#e8f4fb;--ink:#0c2038;--soft:#4b5f77;--pink:#d4156d;--line:#d5e2ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:400 17px/1.55 Onest,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}ul{padding:0;list-style:none}
+h1,h2,h3{font-weight:600;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,56px);line-height:1.06}
+h3{font-size:22px;line-height:1.2}
+.w{width:min(1320px,100% - clamp(32px,7vw,112px));margin-inline:auto}
+.s{padding-block:clamp(64px,9vw,128px)}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--soft);max-width:60ch;margin-top:18px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border:0;border-radius:12px;background:var(--pink);color:#fff;font:600 17px/1 Onest,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s}
+.b:hover{background:#b30f5a}.b.q{background:var(--foam);color:var(--sea)}.b.q:hover{background:#d6eaf6}
+:focus-visible{outline:3px solid #35a7e0;outline-offset:3px}
+header{position:fixed;inset:0 0 auto;z-index:9;color:#fff;transition:background .25s,color .25s}
+header .w{display:flex;align-items:center;gap:30px;height:76px}
+header.on,header.open{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:23px;letter-spacing:-.03em;text-decoration:none;margin-right:auto}
+.logo svg{width:30px;height:30px}
+nav{display:flex;gap:28px}nav a{text-decoration:none;font-weight:500;font-size:16px;padding:12px 0}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+header .b{min-height:44px;padding:0 20px;font-size:16px}
+#m{display:none;width:44px;height:44px;border:0;background:none;color:inherit;padding:10px}
+.hero{position:relative;min-height:max(660px,100svh);display:flex;align-items:flex-end;color:#fff;background:var(--sea);overflow:hidden}
+.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 55%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#062f6399 0,#062f6322 26%,#062f6310 44%,#042a5cd0 100%)}
+.hero .w{position:relative;z-index:1;padding:130px 0 clamp(28px,4vw,56px)}
+h1{font-size:clamp(42px,7vw,96px);line-height:1;letter-spacing:-.04em;max-width:12ch}
+.hero p{font-size:clamp(18px,1.7vw,22px);max-width:46ch;margin:20px 0 34px}
+.find{display:grid;grid-template-columns:1.3fr 1fr 1.2fr auto;background:#fff;color:var(--ink);border-radius:18px;padding:10px}
+.find label{padding:8px 18px;font-size:14px;color:var(--soft);border-right:1px solid var(--line)}
+.find label:nth-of-type(3){border:0}
+select,input,textarea{display:block;width:100%;border:0;background:none;color:var(--ink);font:500 17px/1.4 Onest,system-ui,sans-serif;padding:6px 0;min-height:36px;border-radius:4px}
+.find .b{min-height:64px;padding:0 34px}
+.facts{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,6vw,96px);align-items:end}
+.facts ul{display:grid;gap:0}.facts li{display:grid;grid-template-columns:128px 1fr;gap:18px;align-items:baseline;padding:18px 0;border-top:1px solid var(--line)}
+.facts b{font-size:30px;font-weight:600;letter-spacing:-.03em;color:var(--sea);white-space:nowrap}
+.top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,52px)}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:500 16px Onest,system-ui,sans-serif;cursor:pointer}
+.seg [aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#fff}
+.g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 26px}
+.y{display:block;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;border-radius:16px}
+.y .p{overflow:hidden;border-radius:16px;aspect-ratio:3/2;background:var(--foam)}
+.y img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}.y:hover img{transform:scale(1.045)}
+.y h3{margin:18px 0 6px}.y small{display:block;font-size:16px;color:var(--soft)}
+.y strong{display:block;font-weight:600;font-size:19px;margin-top:10px;color:var(--sea)}
+#no{padding:36px;border-radius:16px;background:var(--foam)}
+.blue{background:var(--sea);color:#fff}.blue .lead{color:#dcecfa}
+.isl{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:1fr 1fr;gap:16px}
+.isl figure{position:relative;overflow:hidden;border-radius:18px;min-height:300px}
+.isl figure:first-child{grid-row:1/3;min-height:660px}
+.isl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}.isl figure:hover img{transform:scale(1.03)}
+.isl figcaption{position:absolute;inset:auto 0 0;padding:110px 26px 24px;background:linear-gradient(0deg,#042450e8,#04245000);font-size:17px}
+.isl h3{font-size:clamp(25px,2.6vw,36px);margin-bottom:6px}
+.wide{position:relative;height:clamp(420px,58vw,820px);overflow:hidden}.wide img{width:100%;height:100%;object-fit:cover}
+.steps{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.steps figure{display:grid;grid-template-columns:1fr 1fr;gap:16px}.steps figure img{border-radius:18px;width:100%;height:clamp(300px,38vw,540px);object-fit:cover}.steps figure img+img{margin-top:56px}
+.steps li{padding:20px 0;border-top:1px solid var(--line)}.steps ul{margin-top:32px}.steps li p{color:var(--soft);margin-top:5px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,56px)}
+.duo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;margin-bottom:26px}.duo h2{font-size:clamp(28px,3.2vw,42px)}.duo .b{margin-top:24px}
+.foam{background:var(--foam)}.foam .y .p{background:#d2e6f2}
+.serv{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px)}.serv ul{margin-top:26px}.serv li{padding:14px 0;border-top:1px solid var(--line)}.serv h2{font-size:clamp(28px,3.2vw,42px)}
+.end{position:relative;color:#fff;background:var(--deep)}.end>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.end:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#042450e0,#04245066)}
+.end .w{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.tel{display:grid;gap:4px;margin-top:30px;font-size:clamp(21px,2.1vw,28px);font-weight:600;letter-spacing:-.02em}.tel a{text-decoration:none;padding:6px 0}.tel a:hover{text-decoration:underline;text-underline-offset:6px}
+form{background:#fff;color:var(--ink);border-radius:20px;padding:clamp(20px,2.6vw,34px);display:grid;gap:14px}
+form label{font-size:15px;color:var(--soft)}form :is(input,select,textarea){border:1px solid #b9cad8;border-radius:10px;padding:11px 14px;margin-top:6px;min-height:50px;background:#fff}
+form p{font-size:15px;color:var(--soft)}
+footer{background:var(--deep);color:#dcecfa;padding:36px 0;font-size:16px}footer .w{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}footer .logo{color:#fff}footer a{padding:8px 0}
+dialog{border:0;padding:0;width:min(980px,100% - 24px);max-height:92dvh;border-radius:20px;color:var(--ink);overflow:auto}
+dialog::backdrop{background:#042450b8}
+dialog img{width:100%;aspect-ratio:16/9;object-fit:cover}
+dialog .in{padding:clamp(20px,3.4vw,42px)}dialog h2{font-size:clamp(28px,3.4vw,42px)}
+dialog dl{display:flex;flex-wrap:wrap;gap:16px 44px;margin:24px 0}dt{font-size:15px;color:var(--soft)}dd{font-weight:600;font-size:21px}
+dialog .in>p{color:var(--soft);max-width:68ch;white-space:pre-line}dialog .a{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+#x{position:absolute;right:16px;top:16px;width:48px;height:48px;border:0;border-radius:12px;background:#fff;color:var(--ink);font-size:26px;line-height:1;cursor:pointer;z-index:2}
+@media(max-width:1020px){#m{display:block}header .w>.b{display:none}nav{display:none;position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:0;background:#fff;color:var(--ink);padding:8px max(16px,3.5vw) 24px;box-shadow:0 20px 30px #04245022}.open nav{display:flex}nav a{padding:14px 0;border-bottom:1px solid var(--line);font-size:19px}
+.g{grid-template-columns:1fr 1fr}.find{grid-template-columns:1fr 1fr}.find label{border:0;border-bottom:1px solid var(--line)}.find label:nth-of-type(3){border:0}.find .b{min-height:56px}}
+@media(max-width:760px){.g,.facts,.steps,.duo,.serv,.end .w,.isl{grid-template-columns:minmax(0,1fr)}.isl{grid-template-rows:none}.isl figure:first-child{grid-row:auto;min-height:440px}.g{gap:36px}
+.find label:first-child{grid-column:1/3}.find label{padding:8px 12px}.find label:nth-of-type(3){border-bottom:1px solid var(--line)}.find .b{grid-column:1/3;margin-top:10px}.hero p{margin-bottom:24px}.hero picture img{height:auto;aspect-ratio:1400/1330;bottom:auto}.hero:after{background:linear-gradient(180deg,#062f6380 0,#062f6300 90px,#0a4d9c00 60vw,#0a4d9c 95vw)}.hero .w{padding-top:80vw}.duo{gap:56px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header id="h"><div class="w"><a class="logo" href="#top"><svg viewBox="0 0 30 30" fill="currentColor" aria-hidden="true"><path d="M14 2v18H3C8 15 12 9 14 2ZM17 7c5 4 8 8 9 13h-9ZM2 23h26c-2 3-5 5-8 5H9c-3 0-6-2-7-5Z"/></svg>Free Sail</a>
+<nav id="nav"><a href="#rent">Аренда</a><a href="#greece">Куда идти</a><a href="#school">Школа и регаты</a><a href="#sale">Продажа яхт</a><a href="#service">Сервис</a><a href="#contact">Контакты</a></nav>
+<a class="b" href="https://wa.me/306951354534">WhatsApp</a>
+<button id="m" aria-label="Меню" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button></div></header>
+<main id="top">
+<section class="hero"><picture><source media="(max-width:760px)" srcset="img/hero_m.webp"><img src="img/hero.webp" alt="Парусная яхта у скал в бирюзовой воде, Греция" fetchpriority="high"></picture>
+<div class="w"><h1>Ваша яхта в Греции</h1><p>Парусные яхты и катамараны на неделю и дольше. С русскоговорящим шкипером или без него.</p>
+<div class="find"><label for="d">Начало, суббота<select id="d"></select></label><label for="n">Гостей<select id="n"><option value="0">Любое число</option><option value="4">до 4</option><option value="6">до 6</option><option value="8">до 8</option><option value="10">до 10</option></select></label><label for="t">Яхта<select id="t"><option value="">Любая</option><option value="s">Парусная</option><option value="c">Катамаран</option></select></label><button class="b" id="go">Подобрать</button></div></div></section>
+
+<section class="s"><div class="w facts"><div><h2>Греческие моря — наш дом уже 25 лет</h2><p class="lead">Подберём яхту под вашу компанию, подскажем маршрут, бухты и стоянки. Если вы ни разу не ходили под парусом, с вами пойдёт опытный шкипер.</p></div>
+<ul><li><b>25 лет</b>в морях Греции</li><li><b>24/7</b>на связи, пока вы в море</li><li><b>RU / EN</b>шкиперы и стюарды говорят с вами на одном языке</li></ul></div></section>
+
+<section class="s" id="rent" style="padding-top:0"><div class="w"><div class="top"><div><h2>Яхты в аренду</h2><p class="lead" id="cnt" aria-live="polite">Цена за неделю, начало в субботу.</p></div><div class="seg" id="seg"><button data-t="" aria-pressed="true">Все</button><button data-t="s" aria-pressed="false">Парусные</button><button data-t="c" aria-pressed="false">Катамараны</button></div></div><div class="g" id="r"></div></div></section>
+
+<section class="s blue" id="greece"><div class="w"><div class="top"><div><h2>Куда идти под парусом</h2><p class="lead">Маршрут зависит от вашего опыта, ветра и времени. Вот три района, с которых чаще всего начинают выбор.</p></div></div>
+<div class="isl"><figure><img src="img/cyclades.webp" loading="lazy" alt="Белые дома Санторини над синим морем"><figcaption><h3>Киклады</h3>Белые деревни, Миконос, Парос и Санторини. Летом здесь дует сильный мельтеми, поэтому район лучше подходит тем, кто любит ветер.</figcaption></figure>
+<figure><img src="img/saronic.webp" loading="lazy" alt="Черепичные крыши и гавань острова Идра"><figcaption><h3>Саронический залив</h3>Эгина, Порос и Идра рядом с Афинами. Короткие переходы, удобно для первой недели.</figcaption></figure>
+<figure><img src="img/ionian.webp" loading="lazy" alt="Деревня у тихой бухты и горы"><figcaption><h3>Ионическое море</h3>Зелёные острова, тихие бухты и более мягкий ветер. Хорошо для семьи с детьми.</figcaption></figure></div></div></section>
+<div class="wide"><img src="img/bay.webp" loading="lazy" alt="Яхта на якоре в бирюзовой бухте"></div>
+
+<section class="s"><div class="w steps"><figure><img src="img/street.webp" loading="lazy" alt="Белый дом с синими ставнями и бугенвиллией"><img src="img/dome.webp" loading="lazy" alt="Церковь с синим куполом над морем"></figure><div><h2>Как взять яхту</h2><ul>
+<li><h3>Напишите нам</h3><p>Скажите даты, сколько вас и что хочется увидеть.</p></li>
+<li><h3>Выберите яхту и формат</h3><p>Со шкипером права не нужны. Чтобы идти самостоятельно, понадобится международная шкиперская лицензия.</p></li>
+<li><h3>Согласуйте маршрут</h3><p>Подскажем острова, пляжные остановки и стоянки, чтобы не тратить лишнего.</p></li>
+<li><h3>Выходите в море в субботу</h3><p>Все чартеры начинаются в субботу. Дальше мы на связи круглосуточно.</p></li></ul></div></div></section>
+
+<section class="s foam" id="school"><div class="w duo"><article><img src="img/people.webp" loading="lazy" alt="Компания на палубе парусной яхты"><h2>Free Sail School</h2><p class="lead">Учим управлять яхтой в море, индивидуально и в группах. После школы можно брать яхту без шкипера.</p><a class="b" data-q="Здравствуйте! Хочу узнать про обучение в Free Sail School." href="#contact">Узнать про обучение</a></article>
+<article><img src="img/marina.webp" loading="lazy" alt="Яхты в марине, вид сверху"><h2>Регаты и корпоративы</h2><p class="lead">Собираем флотилии, проводим регаты и тимбилдинг под парусом. Берём на себя яхты и экипажи.</p><a class="b" data-q="Здравствуйте! Хочу обсудить регату или корпоратив под парусом." href="#contact">Обсудить событие</a></article></div></section>
+
+<section class="s" id="sale"><div class="w"><div class="top"><div><h2>Яхты на продажу</h2><p class="lead">Новые и с историей, парусные и моторные. Расскажем о состоянии и организуем осмотр.</p></div></div><div class="g" id="b"></div></div></section>
+<div class="wide"><img src="img/mykonos.webp" loading="lazy" alt="Набережная Миконоса со столиками у моря"></div>
+
+<section class="s" id="service"><div class="w serv"><div><h2>Сервис и ремонт</h2><p class="lead">Готовим парусные и моторные яхты и катамараны к сезону.</p><ul><li>Покраска и полировка корпуса</li><li>Покрытие против обрастания</li><li>Ремонт стеклопластика и локальная реставрация</li><li>Защита от осмоса и восстановление</li><li>Лакировка, чистка салона и детейлинг</li></ul></div>
+<div><h2>Менеджмент яхты</h2><p class="lead">Следим за яхтой, пока вас нет, и готовим её к вашему приезду.</p><ul><li>Уход и регулярные осмотры в марине</li><li>Своевременный ремонт</li><li>Топливо, вода и продукты к выходу</li><li>Места в маринах и документы</li><li>Помощь с маршрутом во время плавания</li></ul></div></div></section>
+
+<section class="s end" id="contact"><img src="img/sunset.webp" loading="lazy" alt=""><div class="w"><div><h2>Расскажите, какой отдых вы хотите</h2><p class="lead" style="color:#e6f1fb">Ответим, какие яхты свободны, и пришлём цену на ваши даты.</p><div class="tel"><a href="https://wa.me/306951354534">+30 695 135 4534</a><a href="https://wa.me/306936570911">+30 693 657 0911</a><a href="mailto:info@free-sail.com">info@free-sail.com</a></div></div>
+<form id="f"><label for="fn">Имя<input id="fn" autocomplete="name"></label><label for="fy">Что интересует<select id="fy"></select></label><label for="fm">Сообщение<textarea id="fm" rows="4" placeholder="Даты, сколько вас, нужен ли шкипер"></textarea></label><a class="b" id="send" href="https://wa.me/306951354534">Написать в WhatsApp</a><p>Откроется WhatsApp с готовым текстом. Отправите его вы сами.</p></form></div></section>
+</main>
+<footer><div class="w"><a class="logo" href="#top">Free Sail</a><a href="https://www.instagram.com/igtansail/">Instagram</a><a href="https://www.facebook.com/freesailcom/">Facebook</a><a href="https://www.youtube.com/channel/UCzYj0WNTQI_jWrEK7A1goFQ">YouTube</a><a href="https://www.tiktok.com/@igorbordun2022">TikTok</a></div></footer>
+<dialog id="dl" aria-labelledby="dt"><button id="x" aria-label="Закрыть">×</button><img id="di" alt=""><div class="in"><h2 id="dt"></h2><dl id="dd"></dl><p id="dp"></p><div class="a"><a class="b" id="dq">Спросить в WhatsApp</a><button class="b q" id="dc">Назад к яхтам</button></div></div></dialog>
+<script>{
+const $=i=>document.getElementById(i),WA='https://wa.me/306951354534?text=',eur=n=>n.toLocaleString('ru-RU').replace(/\s/g,'\u00a0')+'\u00a0€';
+const R=[
+{i:1,n:'Lagoon 400 S2',t:'c',p:3400,g:8,k:6,w:4,d:'Быстрый и комфортный катамаран из качественных материалов. В просторных каютах разместятся 8 человек.'},
+{i:2,n:'Sun Odyssey 509',t:'s',p:4090,g:10,k:4,w:4,d:'Популярная яхта 2012 года. Внутри светлый интерьер: твёрдые породы дерева, матовый лак и лёгкие ткани.'},
+{i:5,n:'Sun Odyssey 439 Privilege',t:'s',p:2820,g:10,k:4,w:2,d:'Классический вкус, отличный ход и комфорт для большой компании.'},
+{i:6,n:'Sun Odyssey 49 DS',t:'s',p:2470,g:10,k:4,w:3,d:'Классическая яхта с отличными ходовыми качествами и просторной палубой.'},
+{i:3,n:'Sun Odyssey 42i',t:'s',p:1900,g:8,k:2,w:3,d:'Новые решения вместе с проверенной временем классикой.'},
+{i:4,n:'Sun Odyssey 39i',t:'s',p:1550,g:6,k:3,w:1,d:'Отличный выбор для семьи и первой недели под парусом.'}];
+const S=[
+{i:7,n:'Lagoon 38',p:135000,s:'Катамаран, 4 каюты',x:[['Каюты',4],['Санузлы',2]],d:'Четырёхкаютная версия с просторным кокпитом, разделённым на зону управления и зону отдыха. Под мотором идёт до 8 узлов. Управлять катамараном может один человек.'},
+{i:11,n:'Bavaria 47 Ocean',p:132000,s:'3 каюты, центральный кокпит',x:[['Каюты',3],['Санузлы',2],['Моточасы','1852'],['Флаг','Германия'],['НДС','оплачен']],d:'Редкая модель с центральным кокпитом: выпущено 25 штук, корпус усилен кевларом. Только семейная эксплуатация, в чартере не была.\n\nАрка с солнечными панелями, инвертор 2,5 кВт, два автопилота, 6 лебёдок Harken (2 электрические), картплоттер Raymarine e127, якорная цепь 100 м, тендер Zodiac 2016 года с мотором.'},
+{i:12,n:'Bavaria 46 Cruiser',p:97000,s:'3 каюты, два штурвала',x:[['Каюты',3],['Санузлы',3]],d:'Просторная трёхкаютная версия. Хорошо идёт в бакштаг и галфвинд, уверенно в полный бейдевинд. Под мотором до 8 узлов, хорошо маневрирует при швартовке.'},
+{i:8,n:'Beneteau Oceanis 423',p:78000,s:'4 каюты, Греция',x:[['Каюты',4],['Санузлы',3],['Двигатель','Yanmar, 50 л. с.'],['Моточасы','3800'],['Флаг','Греция'],['НДС','не оплачен']],d:'Паруса 2015 года, стаксель и грот на закрутке. Электрическая лебёдка, солнечные батареи, инвертор на 220 В, радиостанция VHF 2015 года. Тендер 2,4 м с мотором Mercury 2,5 л. с.'},
+{i:10,n:'Sun Odyssey 40',p:59000,s:'3 каюты, Греция',x:[['Каюты',3],['Санузлы',2],['Двигатель','Yanmar 4JH3E'],['Флаг','Греция'],['НДС','не оплачен']],d:'Паруса 2017 года: стаксель на закрутке, грот со сквозными латами. Стоит в Греции.'},
+{i:9,n:'Кеч 1967 года',p:36000,s:'Единственный экземпляр, Англия',x:[['Год','1967'],['Каюты','2 + кают-компания'],['Санузлы',2],['Флаг','Финляндия'],['НДС','оплачен']],d:'Построен в единственном экземпляре. Металлический корпус и тик. Двигатель Ford 1988 года, капитальный ремонт в 2014 году. Стандартная электроника и радар.'}];
+const kind=y=>y.t==='c'?'Катамаран':'Парусная яхта';
+const word=n=>n<5?'каюты':'кают';
+const card=(y,r)=>`<button class="y" data-r="${r}" data-i="${y.i}"><div class="p"><img src="img/y${y.i}.webp" loading="lazy" alt="${y.n}"></div><h3>${y.n}</h3><small>${r?`${kind(y)}, ${y.k} ${word(y.k)}, до ${y.g} гостей`:y.s}</small><strong>${r?`от ${eur(y.p)} за неделю`:eur(y.p)}</strong></button>`;
+/* субботы сезона: апрель–октябрь */
+const now=new Date(),d=new Date(now.getFullYear(),now.getMonth(),now.getDate());d.setDate(d.getDate()+((6-d.getDay()+7)%7||7));
+let o='<option value="">Дата ещё не выбрана</option>',c=0;while(c<30){const m=d.getMonth();if(m>2&&m<10){const s=d.toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'}).replace(' г.','');o+=`<option>${s}</option>`;c++}d.setDate(d.getDate()+7)}$('d').innerHTML=o;
+const draw=()=>{const t=$('t').value,n=+$('n').value,l=R.filter(y=>(!t||y.t===t)&&y.g>=n),dt=$('d').value;
+ $('r').innerHTML=l.length?l.map(y=>card(y,1)).join(''):'<p id="no">В списке нет такой яхты. Напишите нам, подберём другую под вашу компанию.</p>';
+ $('cnt').textContent=dt?`Цена за неделю. Начало ${dt}: свободна ли яхта, уточним в ответе.`:'Цена за неделю, начало в субботу.';
+ document.querySelectorAll('#seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t))};
+['t','n','d'].forEach(i=>$(i).addEventListener('change',draw));
+$('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('t').value=b.dataset.t;draw()}});
+$('go').addEventListener('click',()=>{draw();$('rent').scrollIntoView()});draw();
+$('b').innerHTML=S.map(y=>card(y,0)).join('');
+const dl=$('dl');
+document.addEventListener('click',e=>{const b=e.target.closest('.y');if(b){const r=+b.dataset.r,y=(r?R:S).find(v=>v.i==b.dataset.i);
+ $('di').src=`img/y${y.i}.webp`;$('di').alt=y.n;$('dt').textContent=y.n;$('dp').textContent=y.d;
+ const x=r?[['Цена за неделю','от '+eur(y.p)],['Гостей','до '+y.g],['Каюты',y.k],['Санузлы',y.w]]:[['Цена',eur(y.p)],...y.x];
+ $('dd').innerHTML=x.map(v=>`<div><dt>${v[0]}</dt><dd>${v[1]}</dd></div>`).join('');
+ const dt=$('d').value;$('dq').href=WA+encodeURIComponent(r?`Здравствуйте! Хочу арендовать ${y.n}${dt?', начало '+dt:''}. Свободна ли яхта?`:`Здравствуйте! Интересует покупка: ${y.n}, ${eur(y.p)}.`);
+ dl.showModal();dl.scrollTop=0}
+ const q=e.target.closest('[data-q]');if(q){$('fm').value=q.dataset.q;msg()}
+ if(e.target===dl)dl.close()});
+$('x').onclick=$('dc').onclick=()=>dl.close();
+$('fy').innerHTML=['Аренда яхты','Покупка яхты','Парусная школа','Регата или корпоратив','Сервис или менеджмент'].map(v=>`<option>${v}</option>`).join('');
+const msg=()=>{const n=$('fn').value.trim(),m=$('fm').value.trim();$('send').href=WA+encodeURIComponent([`Здравствуйте!${n?' Меня зовут '+n+'.':''} Интересует: ${$('fy').value.toLowerCase()}.`,m.replace(/^Здравствуйте!\s*/,'')].filter(Boolean).join('\n'))};
+$('f').addEventListener('input',msg);$('f').addEventListener('submit',e=>e.preventDefault());msg();
+const h=$('h'),sc=()=>h.classList.toggle('on',scrollY>40);addEventListener('scroll',sc,{passive:true});sc();
+const mt=v=>{h.classList.toggle('open',v);$('m').setAttribute('aria-expanded',h.classList.contains('open'))};
+$('m').onclick=()=>mt();$('nav').onclick=()=>mt(false);
+}</script></body></html>
