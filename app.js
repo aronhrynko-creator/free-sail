@@ -1,4 +1,4 @@
-{const $=i=>document.getElementById(i),A=s=>[...document.querySelectorAll(s)],WA='https://wa.me/306951354534?text=';
+{const $=i=>document.getElementById(i),A=s=>[...document.querySelectorAll(s)],WA='https://wa.me/'+(document.body.dataset.wa||'306951354534')+'?text=';
 /* субботы сезона: апрель–октябрь */
 const D=$('d'),N=$('n'),T=$('t'),L=$('list'),ask=$('ask');
 if(D){const now=new Date(),d=new Date(now.getFullYear(),now.getMonth(),now.getDate());d.setDate(d.getDate()+((6-d.getDay()+7)%7||7));
